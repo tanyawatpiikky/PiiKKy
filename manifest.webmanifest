@@ -1,0 +1,10 @@
+{
+  "name":"PIIKKY FACE SWAP STUDIO",
+  "short_name":"PIIKKY SWAP",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#100e18",
+  "theme_color":"#171323",
+  "orientation":"any",
+  "icons":[]
+}
